@@ -36,13 +36,14 @@ export default function PrivacyPage() {
           <h2 className="font-heading text-[18px] ink">Your rights</h2>
           <p>
             Export or delete your data anytime from Settings. Encrypted backups use a passphrase only you know.
-            To request account deletion, sign out and contact your project administrator.
+            To request account deletion, email admin@6x7.gr.
           </p>
         </section>
         <section>
           <h2 className="font-heading text-[18px] ink">Contact</h2>
           <p>
-            Questions about privacy? Use the floating chat button or email your app administrator.
+            Digestive Diary is provided by 6x7, CVR 46919505, Denmark, which is responsible for your data. Questions
+            about privacy? Email <a href="mailto:admin@6x7.gr" className="underline">admin@6x7.gr</a> or use the floating chat button.
           </p>
         </section>
       </div>

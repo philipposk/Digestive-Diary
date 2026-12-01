@@ -39,6 +39,13 @@ export default function TermsPage() {
             cloud sync depends on Supabase and your network connection.
           </p>
         </section>
+        <section>
+          <h2 className="font-heading text-[18px] ink">Who provides the service</h2>
+          <p>
+            Digestive Diary is provided by 6x7, CVR 46919505, Denmark. Contact:{" "}
+            <a href="mailto:admin@6x7.gr" className="underline">admin@6x7.gr</a>.
+          </p>
+        </section>
       </div>
     </article>
   );
